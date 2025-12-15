@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-display), 'Inter', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.12), transparent 30%),
+    radial-gradient(circle at 90% 10%, rgba(56, 189, 248, 0.1), transparent 25%),
+    #f8fafc;
+  color: #0f172a;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.2);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.step-card {
+  @apply rounded-2xl border border-slate-200 bg-white p-6 shadow-card;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-ink px-4 py-2 font-medium text-white transition hover:-translate-y-[1px] hover:bg-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky focus-visible:ring-offset-2 disabled:translate-y-0 disabled:bg-slate-400;
+}
+
+.button-ghost {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-200 px-4 py-2 font-medium text-ink transition hover:-translate-y-[1px] hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky focus-visible:ring-offset-2 disabled:border-slate-200 disabled:text-slate-400;
+}
